@@ -29,3 +29,7 @@ se realizara lo siguiente: explorar, limpiar y analizar los datos para construir
 - Identificar patrones de consumo
 - Diseñar estrategias de retención
 - Sugerir mejoras en los planes
+
+## 🛠️ Herramientas de la lección
+- Jupyter Notebook
+- Python: pandas, numpy, seaborn, matplotlib
